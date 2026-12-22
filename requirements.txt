@@ -1,0 +1,6 @@
+fastapi==0.168.4
+llama-index-core==0.14.26
+pydantic==2.14.4
+pypdf==7.4.2
+qdrant-client==1.21.0
+uvicorn==0.58.0

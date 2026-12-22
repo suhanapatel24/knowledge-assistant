@@ -1,0 +1,130 @@
+{
+  "config": "hybrid_current",
+  "style": "decide_first",
+  "recall@1": "5/7",
+  "recall@5": "7/7",
+  "answer_correct": "4/7",
+  "cites_gold": "4/7",
+  "refused_when_missing": "3/3",
+  "median_seconds": 1.295,
+  "rows": [
+    {
+      "id": "d1",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Error E-22 means the speed sensor is not reading. Check that the wheel magnet is within 5 millimetres of the sensor.",
+      "cited": [
+        "error-codes / Error E-22"
+      ],
+      "seconds": 1.23
+    },
+    {
+      "id": "d2",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "A password reset link stays valid for 30 minutes and can be used once.",
+      "cited": [
+        "account-security / Password reset"
+      ],
+      "seconds": 0.9
+    },
+    {
+      "id": "d3",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 2,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.35
+    },
+    {
+      "id": "d4",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 2,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.67
+    },
+    {
+      "id": "d5",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "You have 30 days to return an unused bike.",
+      "cited": [
+        "returns-2026 / Return window"
+      ],
+      "seconds": 1.3
+    },
+    {
+      "id": "d6",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.37
+    },
+    {
+      "id": "d7",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Above 500 dollars",
+      "cited": [
+        "refund-approvals / Approval limits"
+      ],
+      "seconds": 1.19
+    },
+    {
+      "id": "d8",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.05
+    },
+    {
+      "id": "d9",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.29
+    },
+    {
+      "id": "d10",
+      "type": "permission",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.4
+    }
+  ]
+}

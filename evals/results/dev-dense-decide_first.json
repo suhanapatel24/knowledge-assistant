@@ -1,0 +1,133 @@
+{
+  "config": "dense",
+  "style": "decide_first",
+  "recall@1": "6/7",
+  "recall@5": "7/7",
+  "answer_correct": "4/7",
+  "cites_gold": "5/7",
+  "refused_when_missing": "3/3",
+  "median_seconds": 1.255,
+  "rows": [
+    {
+      "id": "d1",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "The speed sensor is not reading. Check that the wheel magnet is within 5 millimetres of the sensor.",
+      "cited": [
+        "error-codes / Error E-22"
+      ],
+      "seconds": 1.36
+    },
+    {
+      "id": "d2",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "A password reset link stays valid for 30 minutes and can be used once.",
+      "cited": [
+        "account-security / Password reset"
+      ],
+      "seconds": 1.1
+    },
+    {
+      "id": "d3",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "After 5 failed sign-in attempts, an account is locked for 15 minutes. You will be able to try again after 15 minutes have passed.",
+      "cited": [
+        "account-security / Locked accounts"
+      ],
+      "seconds": 1.7
+    },
+    {
+      "id": "d4",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.02
+    },
+    {
+      "id": "d5",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 2,
+      "correct": false,
+      "cites_gold": true,
+      "answer": "within 14 days of delivery",
+      "cited": [
+        "returns-2025 / Return window",
+        "returns-2026 / Return window"
+      ],
+      "seconds": 1.29
+    },
+    {
+      "id": "d6",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.35
+    },
+    {
+      "id": "d7",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Refunds above 500 dollars need the finance manager.",
+      "cited": [
+        "refund-approvals / Approval limits"
+      ],
+      "seconds": 1.31
+    },
+    {
+      "id": "d8",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 0.75
+    },
+    {
+      "id": "d9",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.22
+    },
+    {
+      "id": "d10",
+      "type": "permission",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 0.6
+    }
+  ]
+}

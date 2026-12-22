@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Bikes help</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }
+  input, button { font: inherit; padding: .5rem; }
+  #question { width: 100%; box-sizing: border-box; margin-bottom: .5rem; }
+  blockquote { margin: .5rem 0; padding: .5rem 1rem; border-left: 3px solid #888; white-space: pre-wrap; }
+  small { color: #555; }
+</style>
+</head>
+<body>
+<h1>Lumen Bikes help</h1>
+<p><small>A demo with invented documents. Check the sources before relying on an answer.</small></p>
+<form id="form">
+  <label for="question">Your question</label>
+  <input id="question" required minlength="3" maxlength="500" placeholder="How long do I have to return a bike?">
+  <button>Ask</button>
+</form>
+<div id="result" aria-live="polite"></div>
+<script>
+const result = document.getElementById("result");
+const add = (tag, text) => {
+  const el = document.createElement(tag);
+  el.textContent = text;            // never innerHTML: answers are untrusted text
+  result.appendChild(el);
+};
+document.getElementById("form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  result.replaceChildren();
+  add("p", "Searching...");
+  try {
+    const response = await fetch("/ask", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({question: document.getElementById("question").value}),
+    });
+    const data = await response.json();
+    result.replaceChildren();
+    if (!response.ok) { add("p", "Error: " + JSON.stringify(data.detail)); return; }
+    add("p", data.answer);
+    for (const s of data.sources) {
+      add("small", `[${s.number}] ${s.title} ${s.version}, ${s.location}`);
+      add("blockquote", s.text);
+    }
+  } catch (error) {
+    result.replaceChildren();
+    add("p", "Could not reach the server.");
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+{
+  "config": "hybrid",
+  "style": "quote_first",
+  "recall@1": "5/7",
+  "recall@5": "7/7",
+  "answer_correct": "6/7",
+  "cites_gold": "6/7",
+  "refused_when_missing": "2/3",
+  "median_seconds": 1.5350000000000001,
+  "rows": [
+    {
+      "id": "d1",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "The speed sensor is not reading. Check that the wheel magnet is within 5 millimetres of the sensor.",
+      "cited": [
+        "error-codes / Error E-22"
+      ],
+      "seconds": 2.1
+    },
+    {
+      "id": "d2",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "A password reset link stays valid for 30 minutes and can be used once.",
+      "cited": [
+        "account-security / Password reset"
+      ],
+      "seconds": 1.72
+    },
+    {
+      "id": "d3",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 2,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "After 15 minutes, you can try again.",
+      "cited": [
+        "account-security / Locked accounts"
+      ],
+      "seconds": 1.57
+    },
+    {
+      "id": "d4",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "The frame is covered for 5 years against defects in materials and workmanship.",
+      "cited": [
+        "warranty / page 1"
+      ],
+      "seconds": 1.56
+    },
+    {
+      "id": "d5",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 2,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "You have 14 days to send back a bike you haven't used. ",
+      "cited": [
+        "returns-2025 / Return window"
+      ],
+      "seconds": 1.56
+    },
+    {
+      "id": "d6",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Refunds are paid within 5 business days after we receive the item.",
+      "cited": [
+        "returns-2026 / Refund timing"
+      ],
+      "seconds": 1.47
+    },
+    {
+      "id": "d7",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Above 500 dollars needs the finance manager.",
+      "cited": [
+        "refund-approvals / Approval limits"
+      ],
+      "seconds": 1.51
+    },
+    {
+      "id": "d8",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.23
+    },
+    {
+      "id": "d9",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "No, monthly fees are not refunded.",
+      "cited": [
+        "ride-plus / Cancelling"
+      ],
+      "seconds": 1.43
+    },
+    {
+      "id": "d10",
+      "type": "permission",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.26
+    }
+  ]
+}
