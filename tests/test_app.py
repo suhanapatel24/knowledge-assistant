@@ -68,12 +68,15 @@ def test_unknown_role_fails_closed(client):
 ])
 def test_unsupported_answers_are_withheld(reply):
     passages = [CHUNKS[0].to_dict()]
-    assert answer("q?", passages, fake_chat(reply))["answer"] == NOT_FOUND
+    assert answer("q?", passages, fake_chat(reply), style="decide_first")["answer"] == NOT_FOUND
 
 
 def test_api(client, monkeypatch):
     monkeypatch.setenv("STAFF_TOKEN", "test-token")
-    chat = fake_chat({"answerable": True, "answer": "Stated.", "citations": [1]})
+    def chat(system, user, schema):  # quotes the first passage it was given
+        quote = user.split("\n")[2]
+        return json.dumps({"quote": quote, "citations": [1], "answer": "Stated.", "answerable": True})
+
     web = TestClient(create_app(client, fake_embed, chat))
     body = {"question": "What are the refund approval limits?"}
     public = web.post("/ask", json=body).json()

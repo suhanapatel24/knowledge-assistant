@@ -1,0 +1,126 @@
+{
+  "config": "dense",
+  "style": "decide_first",
+  "recall@1": "6/7",
+  "recall@5": "7/7",
+  "answer_correct": "1/7",
+  "cites_gold": "2/7",
+  "refused_when_missing": "3/3",
+  "median_seconds": 1.16,
+  "rows": [
+    {
+      "id": "h1",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.38
+    },
+    {
+      "id": "h2",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Express delivery costs 18 dollars.",
+      "cited": [
+        "shipping / Delivery times"
+      ],
+      "seconds": 1.12
+    },
+    {
+      "id": "h3",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.36
+    },
+    {
+      "id": "h4",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.36
+    },
+    {
+      "id": "h5",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": true,
+      "answer": "Lumen Bikes",
+      "cited": [
+        "returns-2026 / Return shipping"
+      ],
+      "seconds": 0.97
+    },
+    {
+      "id": "h6",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 3,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.16
+    },
+    {
+      "id": "h7",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.16
+    },
+    {
+      "id": "h8",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.0
+    },
+    {
+      "id": "h9",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.21
+    },
+    {
+      "id": "h10",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.11
+    }
+  ]
+}

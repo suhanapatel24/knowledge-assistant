@@ -1,0 +1,136 @@
+{
+  "config": "dense",
+  "style": "quote_first",
+  "recall@1": "6/7",
+  "recall@5": "7/7",
+  "answer_correct": "4/7",
+  "cites_gold": "5/7",
+  "refused_when_missing": "3/3",
+  "median_seconds": 1.29,
+  "rows": [
+    {
+      "id": "h1",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Remove the battery, clean the contacts and reinsert it.",
+      "cited": [
+        "error-codes / Error E-31"
+      ],
+      "seconds": 1.95
+    },
+    {
+      "id": "h2",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Express delivery costs 18 dollars.",
+      "cited": [
+        "shipping / Delivery times"
+      ],
+      "seconds": 1.61
+    },
+    {
+      "id": "h3",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "You need to report the damaged parcel within 48 hours of delivery.",
+      "cited": [
+        "shipping / Damaged parcels"
+      ],
+      "seconds": 1.86
+    },
+    {
+      "id": "h4",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "For storage longer than a month, keep the battery at about 60 percent charge.",
+      "cited": [
+        "battery-safety / page 1",
+        "battery-safety / page 2",
+        "returns-2026 / Return window",
+        "returns-2025 / Return window",
+        "ride-plus / Cancelling"
+      ],
+      "seconds": 2.28
+    },
+    {
+      "id": "h5",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": true,
+      "answer": "Lumen pays to ship back an item that is faulty.",
+      "cited": [
+        "returns-2026 / Return shipping"
+      ],
+      "seconds": 1.37
+    },
+    {
+      "id": "h6",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 3,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 0.98
+    },
+    {
+      "id": "h7",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.16
+    },
+    {
+      "id": "h8",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.06
+    },
+    {
+      "id": "h9",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.11
+    },
+    {
+      "id": "h10",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.21
+    }
+  ]
+}

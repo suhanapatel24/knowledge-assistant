@@ -1,0 +1,130 @@
+{
+  "config": "hybrid_current",
+  "style": "decide_first",
+  "recall@1": "6/7",
+  "recall@5": "6/7",
+  "answer_correct": "3/7",
+  "cites_gold": "4/7",
+  "refused_when_missing": "3/3",
+  "median_seconds": 1.1400000000000001,
+  "rows": [
+    {
+      "id": "h1",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Remove the battery, clean the contacts and reinsert it.",
+      "cited": [
+        "error-codes / Error E-31"
+      ],
+      "seconds": 1.11
+    },
+    {
+      "id": "h2",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Express delivery costs 18 dollars.",
+      "cited": [
+        "shipping / Delivery times"
+      ],
+      "seconds": 0.94
+    },
+    {
+      "id": "h3",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.0
+    },
+    {
+      "id": "h4",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "about 60 percent",
+      "cited": [
+        "battery-safety / page 1"
+      ],
+      "seconds": 1.07
+    },
+    {
+      "id": "h5",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": true,
+      "answer": "Lumen Bikes",
+      "cited": [
+        "returns-2026 / Return shipping"
+      ],
+      "seconds": 1.08
+    },
+    {
+      "id": "h6",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": null,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.81
+    },
+    {
+      "id": "h7",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.93
+    },
+    {
+      "id": "h8",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.37
+    },
+    {
+      "id": "h9",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.34
+    },
+    {
+      "id": "h10",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.17
+    }
+  ]
+}

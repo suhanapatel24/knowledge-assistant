@@ -1,0 +1,132 @@
+{
+  "config": "hybrid_current",
+  "style": "quote_first",
+  "recall@1": "6/7",
+  "recall@5": "6/7",
+  "answer_correct": "4/7",
+  "cites_gold": "4/7",
+  "refused_when_missing": "3/3",
+  "median_seconds": 1.505,
+  "rows": [
+    {
+      "id": "h1",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Remove the battery, clean the contacts and reinsert it.",
+      "cited": [
+        "error-codes / Error E-31"
+      ],
+      "seconds": 1.81
+    },
+    {
+      "id": "h2",
+      "type": "keyword",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "Express delivery costs 18 dollars.",
+      "cited": [
+        "shipping / Delivery times"
+      ],
+      "seconds": 1.48
+    },
+    {
+      "id": "h3",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": true,
+      "cites_gold": true,
+      "answer": "You need to report the damaged parcel within 48 hours of delivery.",
+      "cited": [
+        "shipping / Damaged parcels"
+      ],
+      "seconds": 1.57
+    },
+    {
+      "id": "h4",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.65
+    },
+    {
+      "id": "h5",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": true,
+      "answer": "Lumen Bikes pays to ship back an item that is faulty.",
+      "cited": [
+        "returns-2026 / Return shipping"
+      ],
+      "seconds": 1.53
+    },
+    {
+      "id": "h6",
+      "type": "version",
+      "answerable": true,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "Yes, you can return a bike light after opening the package within 30 days of delivery.",
+      "cited": [
+        "returns-2026 / Return window"
+      ],
+      "seconds": 2.04
+    },
+    {
+      "id": "h7",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.28
+    },
+    {
+      "id": "h8",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.24
+    },
+    {
+      "id": "h9",
+      "type": "paraphrase",
+      "answerable": true,
+      "gold_rank": 1,
+      "correct": false,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.15
+    },
+    {
+      "id": "h10",
+      "type": "missing",
+      "answerable": false,
+      "gold_rank": null,
+      "correct": true,
+      "cites_gold": false,
+      "answer": "I could not find that in the documents.",
+      "cited": [],
+      "seconds": 1.24
+    }
+  ]
+}
