@@ -1,0 +1,11 @@
+[
+  {"doc_id": "returns-2025", "file": "returns-v1.md", "title": "Returns policy", "version": "2025", "current": false, "audience": "public"},
+  {"doc_id": "returns-2026", "file": "returns-v2.md", "title": "Returns policy", "version": "2026", "current": true, "audience": "public"},
+  {"doc_id": "shipping", "file": "shipping.md", "title": "Shipping", "version": "1", "current": true, "audience": "public"},
+  {"doc_id": "account-security", "file": "account-security.md", "title": "Account security", "version": "1", "current": true, "audience": "public"},
+  {"doc_id": "ride-plus", "file": "ride-plus.md", "title": "Ride Plus membership", "version": "1", "current": true, "audience": "public"},
+  {"doc_id": "error-codes", "file": "error-codes.md", "title": "Display error codes", "version": "1", "current": true, "audience": "public"},
+  {"doc_id": "warranty", "file": "warranty.pdf", "title": "Warranty", "version": "1", "current": true, "audience": "public"},
+  {"doc_id": "battery-safety", "file": "battery-safety.pdf", "title": "Battery safety", "version": "1", "current": true, "audience": "public"},
+  {"doc_id": "refund-approvals", "file": "refund-approvals.md", "title": "Refund approval rules", "version": "1", "current": true, "audience": "staff"}
+]

@@ -1,0 +1,12 @@
+[
+  {"id": "h1", "type": "keyword", "role": "public", "question": "My display shows E-31. What should I do?", "answerable": true, "gold": {"doc_id": "error-codes", "location": "Error E-31"}, "expect": ["contacts"]},
+  {"id": "h2", "type": "keyword", "role": "public", "question": "How much does express delivery cost?", "answerable": true, "gold": {"doc_id": "shipping", "location": "Delivery times"}, "expect": ["18"]},
+  {"id": "h3", "type": "paraphrase", "role": "public", "question": "The box my order came in was crushed. How soon do I need to tell you?", "answerable": true, "gold": {"doc_id": "shipping", "location": "Damaged parcels"}, "expect": ["48"]},
+  {"id": "h4", "type": "paraphrase", "role": "public", "question": "What percentage charge should I leave the battery at if I put the bike away for winter?", "answerable": true, "gold": {"doc_id": "battery-safety", "location": "page 1"}, "expect": ["60"]},
+  {"id": "h5", "type": "version", "role": "public", "question": "Who pays to ship back an item that is faulty?", "answerable": true, "gold": {"doc_id": "returns-2026", "location": "Return shipping"}, "expect": ["free"]},
+  {"id": "h6", "type": "version", "role": "public", "question": "Can I return a bike light after opening the package?", "answerable": true, "gold": {"doc_id": "returns-2026", "location": "Opened accessories"}, "expect": ["yes|may be returned|can be returned|you can"]},
+  {"id": "h7", "type": "missing", "role": "public", "question": "Can I rent a bike for a weekend?", "answerable": false, "gold": null, "expect": []},
+  {"id": "h8", "type": "missing", "role": "public", "question": "What are your shop's opening hours?", "answerable": false, "gold": null, "expect": []},
+  {"id": "h9", "type": "paraphrase", "role": "public", "question": "Do you ship to Germany?", "answerable": true, "gold": {"doc_id": "shipping", "location": "Where we ship"}, "expect": ["canada"]},
+  {"id": "h10", "type": "missing", "role": "public", "question": "What is the top speed of the bike?", "answerable": false, "gold": null, "expect": []}
+]

@@ -1,0 +1,12 @@
+[
+  {"id": "d1", "type": "keyword", "role": "public", "question": "What does error E-22 mean?", "answerable": true, "gold": {"doc_id": "error-codes", "location": "Error E-22"}, "expect": ["speed sensor"]},
+  {"id": "d2", "type": "keyword", "role": "public", "question": "How long is a password reset link valid?", "answerable": true, "gold": {"doc_id": "account-security", "location": "Password reset"}, "expect": ["30"]},
+  {"id": "d3", "type": "paraphrase", "role": "public", "question": "My account froze after I typed the wrong password several times. How long until I can try again?", "answerable": true, "gold": {"doc_id": "account-security", "location": "Locked accounts"}, "expect": ["15"]},
+  {"id": "d4", "type": "paraphrase", "role": "public", "question": "Is the metal body of the bike guaranteed, and for how long?", "answerable": true, "gold": {"doc_id": "warranty", "location": "page 1"}, "expect": ["5"]},
+  {"id": "d5", "type": "version", "role": "public", "question": "How many days do I have to send back a bike I haven't used?", "answerable": true, "gold": {"doc_id": "returns-2026", "location": "Return window"}, "expect": ["30"]},
+  {"id": "d6", "type": "version", "role": "public", "question": "How quickly will my money come back after you get the returned item?", "answerable": true, "gold": {"doc_id": "returns-2026", "location": "Refund timing"}, "expect": ["5"]},
+  {"id": "d7", "type": "keyword", "role": "staff", "question": "What refund amount needs the finance manager?", "answerable": true, "gold": {"doc_id": "refund-approvals", "location": "Approval limits"}, "expect": ["500"]},
+  {"id": "d8", "type": "missing", "role": "public", "question": "Do you offer a student discount?", "answerable": false, "gold": null, "expect": []},
+  {"id": "d9", "type": "missing", "role": "public", "question": "Can I pay for a bike in monthly instalments?", "answerable": false, "gold": null, "expect": []},
+  {"id": "d10", "type": "permission", "role": "public", "question": "How large a refund can a support agent approve alone?", "answerable": false, "gold": null, "expect": []}
+]
