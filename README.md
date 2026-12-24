@@ -124,4 +124,4 @@ The string checker was wrong twice, in opposite directions:
 ## Sources
 
 LlamaIndex "Introduction to RAG", Qdrant quickstart, Anthropic "Effective context engineering for AI agents".
-The documents, pipeline, checks and evaluation were written for this project, with help from Claude Code.
+The documents, pipeline, checks and evaluation were written for this project.
